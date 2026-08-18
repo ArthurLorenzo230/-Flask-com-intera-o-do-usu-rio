@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Validação de Permissões</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f7fb;
+        margin: 0;
+        padding: 40px 20px;
+      }
+      .container {
+        max-width: 480px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      }
+      h1 {
+        margin-top: 0;
+        text-align: center;
+      }
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      input {
+        padding: 10px 12px;
+        border: 1px solid #cfd8dc;
+        border-radius: 8px;
+        font-size: 16px;
+      }
+      button {
+        padding: 12px;
+        background: #1d4ed8;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Validação de Permissões</h1>
+      <form action="/validacao" method="POST">
+        <input type="text" name="nome" placeholder="Nome" required />
+        <input type="text" name="sobrenome" placeholder="Sobrenome" required />
+        <input type="number" name="idade" placeholder="Idade" min="0" required />
+        <button type="submit">Validar</button>
+      </form>
+    </div>
+  </body>
+</html>
